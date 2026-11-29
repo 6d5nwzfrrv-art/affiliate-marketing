@@ -1,6 +1,6 @@
-# Sub For Less — Affiliate Marketing Website
+# Affiliate Marketing — Affiliate Marketing Website
 
-A premium, responsive static website for the Sub For Less affiliate marketing training and optional private coaching program.
+A premium, responsive static website for the Affiliate Marketing affiliate marketing training and optional private coaching program.
 
 ## Included
 - Responsive landing page inspired by the supplied visual reference
